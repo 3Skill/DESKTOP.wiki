@@ -1,6 +1,6 @@
 # Algorisme per puntuar els concursants
 
-## Funcionament de l'algorisme
+## Funcionament basic de l'algorisme
 
 Aquest algorisme és necessari per poder calcular els punts que tindrà cada jugador per cada pregunta resposta correctament, una vegada acabades les preguntes, se sumaran els punts del jugador i és carregara un rànquing amb 1r, 2n y 3r. No hi ha una mínima possibilitat que hi hagui empat perquè es calcularan els punts amb el temps en mil·lisegons.
 
