@@ -7,18 +7,20 @@ Aquest algorisme és necessari per poder calcular els punts que tindrà cada jug
 ## Condicions, variables i fórmules
 
 1. No encerta pregunta: En aquest cas el jugador no obtindrà cap punt de la resposta en qüestió.
-2. Si encerta pregunta: Solament per haver encertat obtindrà la meitat dels punts de la resposta i després calcularem els punts restants segons les variables i fórmules següents.
+2. Si encerta pregunta: Tant sols per haver encertat obtindrà la meitat dels punts de la resposta i després calcularem els punts restants segons les variables i fórmules següents.
 
 Variables que hem de tenir en compte:
 > x = Temps per pregunta<br>
 > a = Punts per pregunta<br>
 > t = Temps tardat a respondre<br>
 
-Amb aquests variables podrem aconseguir calcula aquestes fórmules, que ens faran falta per poder calcular els punts:
+Utilitzarem aquests variables en les següents fórmules, amb les que podrem calcular els punts:
 > b = x/2 (punts per resposta correcta i punts totals per temps)<br>
 > y = b/x (punts de descompte per segon perdut)<br>
-> p = b - (t*y) (punts total guanyat per temps esmentat)<br>
+> p = b - (t*y) (punts totals guanyats per temps esmentat)<br>
 
 
 ## Diagrama de fluxe
-![](https://github.com/3Skill/DESKTOP/blob/int/DESKTOP/img/flujo.png?raw=true)
+<p align="center">
+  <img  src = "https://github.com/3Skill/DESKTOP/blob/int/DESKTOP/img/diagramaFluxePunts.png?raw=true)"/>
+</p>
