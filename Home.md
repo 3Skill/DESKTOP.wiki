@@ -19,3 +19,4 @@ Amb aquests variables podrem aconseguir les seguents formules:
 
 ## Diagrama de fluxe
 
+![](https://github.com/3Skill/DESKTOP/blob/int/Untitled%20Diagram.drawio.png?raw=true)
