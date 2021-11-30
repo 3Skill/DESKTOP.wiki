@@ -21,4 +21,4 @@ Amb aquests variables podrem aconseguir calcula aquestes fórmules, que ens fara
 
 
 ## Diagrama de fluxe
-# ![](https://github.com/3Skill/DESKTOP/blob/int/Untitled%20Diagram.drawio.png?raw=true)
+![](https://github.com/3Skill/DESKTOP/blob/int/DESKTOP/img/flujo.png?raw=true)
