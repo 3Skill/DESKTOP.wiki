@@ -15,7 +15,7 @@ Variables que hem de tenir en compte:
 > t = Temps tardat a respondre<br>
 
 Utilitzarem aquests variables en les següents fórmules, amb les que podrem calcular els punts:
-> b = x/2 (punts per resposta correcta i punts totals per temps)<br>
+> b = a/2 (punts per resposta correcta i punts totals per temps)<br>
 > y = b/x (punts de descompte per segon perdut)<br>
 > p = b - (t*y) (punts totals guanyats per temps esmentat)<br>
 
